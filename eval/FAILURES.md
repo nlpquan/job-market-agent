@@ -62,3 +62,25 @@ costs one posting's result, not the run. See `src/agent/nodes.py`.
 **Recurred after fix:** Not yet observed again in subsequent runs — will keep
 tracking via `score_failures`/`draft_failures` counts once the eval harness
 is running regularly.
+
+## 4. Score response missing a required field, in real operation
+
+**What happened:** During the first live run against the full 24-posting
+tracker (not the eval set), one posting's fit-score tool call came back
+without the required `missing_skills` field, failing `FitScore` validation:
+`1 validation error for FitScore / missing_skills / Field required`.
+
+**Root cause:** Same underlying issue as failure 3 - the model's structured
+output isn't a hard guarantee, just a strong constraint. This time it omitted
+a required field rather than misshaping the whole response.
+
+**Fix applied:** None needed beyond what failure 3 already put in place -
+`score_node`'s per-posting isolation caught it, recorded it in
+`score_failures`, and the run completed with the other 23 postings scored
+normally (23/24, 0.9583 pass rate). This is the isolation fix working as
+intended on a real, unplanned occurrence rather than a synthetic test.
+
+**Recurred after fix:** N/A - this *is* the recurrence. Tracked going forward
+via `scores_pass_rate` in each run's log; a rate that trends down over many
+runs would be the signal to add retry-on-validation-failure rather than just
+recording it.

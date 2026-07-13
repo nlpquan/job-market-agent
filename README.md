@@ -52,6 +52,20 @@ the same run. Fixed by isolating failures per posting instead of per batch, so o
 response now costs one result instead of the run. Full writeup in
 [eval/FAILURES.md](eval/FAILURES.md#3-malformed-tool-call-output-crashed-the-whole-graph-run).
 
+## Metrics
+
+From two live runs against the real tracker (not the eval snapshot), run back to back:
+
+- **Postings processed:** 24 real postings each run
+- **Postings scored above the fit threshold (drafted):** 5, then 4 on the next run -
+  the model's judgment isn't perfectly deterministic near the threshold boundary,
+  which the eval harness's drift check exists to catch if it gets worse over time
+- **Schema-validation pass rate:** 100% postings, 100% drafts both runs; scores hit
+  100% on one run and 95.8% (23/24) on the other - the one miss is failure 4 in
+  `eval/FAILURES.md`, caught and isolated rather than crashing the run
+- **Tool-call failure rate across both live runs:** 1 failure out of 48 scoring calls
+  (~2%)
+
 ## How to run locally
 
 ```

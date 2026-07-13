@@ -35,6 +35,14 @@ def build_run_summary(state: AgentState, duration_seconds: float) -> dict:
             "score": state["score_failures"],
             "draft": state["draft_failures"],
         },
+        "scores": {
+            url: json.loads(score.model_dump_json())
+            for url, score in state["scores"].items()
+        },
+        "drafts": {
+            url: json.loads(draft.model_dump_json())
+            for url, draft in state["drafts"].items()
+        },
     }
 
 
