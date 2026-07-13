@@ -9,3 +9,4 @@ class AgentState(TypedDict):
     postings: list[JobPosting]
     scores: dict[str, FitScore]
     drafts: dict[str, DraftBullets]
+    ingest_failures: list[dict]

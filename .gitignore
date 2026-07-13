@@ -1,9 +1,9 @@
-# Private build brief - never commit
 project.md
 
 # Environment / secrets
 .env
 .env.*
+!.env.example
 *.key
 profile.json
 secrets/

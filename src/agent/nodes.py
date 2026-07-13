@@ -1,12 +1,12 @@
 from src.agent.state import AgentState
+from src.config import NotionConfig
+from src.ingest.notion import fetch_postings
 
 
-def ingest_node(state: AgentState) -> AgentState:
-    """Pull job postings from configured sources into state.
-
-    Source connectors are not wired up yet.
-    """
-    raise NotImplementedError("ingest_node: source connector not yet configured")
+async def ingest_node(state: AgentState) -> AgentState:
+    """Pull job postings from the Notion tracker database into state."""
+    postings, failures = await fetch_postings(NotionConfig())
+    return {**state, "postings": postings, "ingest_failures": failures}
 
 
 def score_node(state: AgentState) -> AgentState:

@@ -1,10 +1,14 @@
+import asyncio
+
 from src.agent import build_graph
 
 
-def run() -> None:
+async def run() -> None:
     graph = build_graph()
-    graph.invoke({"postings": [], "scores": {}, "drafts": {}})
+    await graph.ainvoke(
+        {"postings": [], "scores": {}, "drafts": {}, "ingest_failures": []}
+    )
 
 
 if __name__ == "__main__":
-    run()
+    asyncio.run(run())
