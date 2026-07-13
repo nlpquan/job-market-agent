@@ -1,3 +1,4 @@
+import argparse
 import asyncio
 import sys
 import time
@@ -6,7 +7,7 @@ from app.run_logger import build_crash_summary, build_run_summary, write_run_log
 from src.agent import build_graph
 
 
-async def run() -> None:
+async def run(tag: str | None = None) -> None:
     graph = build_graph()
     start = time.monotonic()
 
@@ -28,10 +29,19 @@ async def run() -> None:
         raise
 
     duration = time.monotonic() - start
-    summary = build_run_summary(result, duration)
+    summary = build_run_summary(result, duration, tag=tag)
     log_path = write_run_log(summary)
     print(f"run log written to {log_path}")
 
 
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--tag", default=None, help="Label stored in the run log for later reference"
+    )
+    args = parser.parse_args()
+    asyncio.run(run(tag=args.tag))
+
+
 if __name__ == "__main__":
-    asyncio.run(run())
+    main()

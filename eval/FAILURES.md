@@ -84,3 +84,30 @@ intended on a real, unplanned occurrence rather than a synthetic test.
 via `scores_pass_rate` in each run's log; a rate that trends down over many
 runs would be the signal to add retry-on-validation-failure rather than just
 recording it.
+
+## 5. Highest-scoring posting's own draft failed validation
+
+**What happened:** In the run tagged `citable-first-use` (2026-07-13,
+`logs/2026-07-13T06-33-13...json`), the single highest-scoring posting in the
+batch (Everfit, "AI Engineer (LLM, Agents)", fit score 78.0) had its draft
+attempt fail: the model returned 4 bullets, but `DraftBullets` caps `bullets`
+at 3 (`List should have at most 3 items after validation, not 4`). The two
+next-highest postings (72.0 each) drafted successfully.
+
+**Root cause:** Same category as failures 3 and 4 - the forced tool schema
+constrains the shape the model is instructed to return, but doesn't guarantee
+the model stays within array-length limits stated only in the schema
+metadata rather than enforced by the tool-call mechanism itself.
+
+**Fix applied:** None needed beyond the existing isolation - `draft_node`
+caught it, recorded it in `draft_failures`, and the other 3 above-threshold
+postings drafted normally (3/4, 0.75 pass rate). Notable specifically because
+it happened to be the top-ranked posting in a run being kept as a citable
+reference, which is exactly the scenario per-posting isolation exists for:
+losing the best-fit posting's result shouldn't cost the other three.
+
+**Recurred after fix:** N/A - this is the first observed instance of this
+specific shape (previous failures were a wrong-structure response and a
+missing-field response; this one is an over-length array). If bullet-count
+overruns become a recurring pattern, worth tightening the system prompt's
+"2-3 bullets" instruction or adding a repair-and-retry step.
