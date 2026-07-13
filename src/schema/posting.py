@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import datetime, timezone
 
 from pydantic import BaseModel, Field, HttpUrl
 
@@ -12,4 +12,4 @@ class JobPosting(BaseModel):
     source_url: HttpUrl
     raw_description: str
     posted_at: datetime | None = None
-    retrieved_at: datetime = Field(default_factory=datetime.utcnow)
+    retrieved_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
