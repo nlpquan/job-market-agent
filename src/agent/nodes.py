@@ -7,7 +7,14 @@ from src.scoring.fit import load_profile, score_posting
 
 async def ingest_node(state: AgentState) -> AgentState:
     """Pull job postings from the Notion tracker database into state."""
-    postings, failures = await fetch_postings(NotionConfig())
+    try:
+        postings, failures = await fetch_postings(NotionConfig())
+    except Exception as exc:
+        return {
+            **state,
+            "postings": [],
+            "ingest_failures": [{"page_id": None, "error": str(exc)}],
+        }
     return {**state, "postings": postings, "ingest_failures": failures}
 
 
