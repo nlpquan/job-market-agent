@@ -10,3 +10,5 @@ class AgentState(TypedDict):
     scores: dict[str, FitScore]
     drafts: dict[str, DraftBullets]
     ingest_failures: list[dict]
+    score_failures: list[dict]
+    draft_failures: list[dict]

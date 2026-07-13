@@ -23,3 +23,10 @@ class ScoringConfig:
     """Model settings for fit-scoring calls."""
 
     model: str = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5")
+
+
+class DraftingConfig:
+    """Model settings and gating threshold for bullet-drafting calls."""
+
+    model: str = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5")
+    fit_threshold: float = float(os.environ.get("DRAFT_FIT_THRESHOLD", "65"))
