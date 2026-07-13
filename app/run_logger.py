@@ -45,3 +45,13 @@ def write_run_log(summary: dict) -> str:
     with open(path, "w", encoding="utf-8") as f:
         json.dump(summary, f, indent=2)
     return path
+
+
+def build_crash_summary(error: Exception, duration_seconds: float) -> dict:
+    return {
+        "run_id": str(uuid.uuid4()),
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "duration_seconds": round(duration_seconds, 2),
+        "crashed": True,
+        "error": f"{type(error).__name__}: {error}",
+    }
