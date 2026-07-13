@@ -17,3 +17,9 @@ class NotionConfig:
     prop_url: str = os.environ.get("NOTION_PROP_URL", "URL")
     prop_description: str = os.environ.get("NOTION_PROP_DESCRIPTION", "Description")
     prop_posted_at: str = os.environ.get("NOTION_PROP_POSTED_AT", "Posted Date")
+
+
+class ScoringConfig:
+    """Model settings for fit-scoring calls."""
+
+    model: str = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5")
