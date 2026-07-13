@@ -1,0 +1,721 @@
+{
+  "run_id": "c5032629-0290-4a0c-93ee-151e3081652c",
+  "timestamp": "2026-07-13T05:43:27.642830+00:00",
+  "total_postings": 24,
+  "schema_validation_pass_rate": 1.0,
+  "tool_call_failure_rate": 0.0,
+  "results": [
+    {
+      "source_url": "https://itviec.com/it-jobs/mid-sr-embedded-ai-engineer-ai-box-python-c-smartech-5816",
+      "title": "Mid/Sr Embedded AI Engineer (AI Box, Python, C++)",
+      "company": "SMARTECH",
+      "score": 12.0,
+      "matched_skills": [
+        "Python",
+        "Docker",
+        "REST APIs"
+      ],
+      "missing_skills": [
+        "C++",
+        "Embedded C",
+        "Computer Vision",
+        "OpenCV",
+        "TensorRT",
+        "NVIDIA DeepStream SDK",
+        "CUDA",
+        "cuDNN",
+        "Face Recognition",
+        "ANPR",
+        "Object Detection",
+        "RTSP",
+        "WebRTC",
+        "FFmpeg",
+        "MQTT",
+        "Linux embedded systems",
+        "Jetson Nano/Xavier/Orin",
+        "SQLite/MySQL/Redis"
+      ],
+      "rationale": "Candidate has strong AI/LLM/backend software skills but lacks the embedded systems, C++, computer vision, and NVIDIA hardware-specific expertise required for this role."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/18-1-big-data-ai-engineer-trung-tam-thong-tin-tin-dung-quoc-gia-viet-nam-cic-1942",
+      "title": "[18.1] Big Data / AI Engineer",
+      "company": "TRUNG TÂM THÔNG TIN TÍN DỤNG QUỐC GIA VIỆT NAM (CIC)",
+      "score": 28.0,
+      "matched_skills": [
+        "Python",
+        "Machine Learning (scikit-learn, PyTorch)",
+        "AI/LLM project experience",
+        "REST APIs"
+      ],
+      "missing_skills": [
+        "Big Data architecture (Hadoop/Spark)",
+        "Enterprise/banking system architecture experience",
+        "Big Data infrastructure evaluation",
+        "Financial/banking domain experience",
+        "English fluency for international documentation (unverified)"
+      ],
+      "rationale": "Candidate has strong AI/ML/LLM engineering skills but lacks Big Data architecture expertise and banking/financial enterprise system experience central to this role.\""
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/junior-business-analyst-ai-products-co-dao-tao-protonx-4307",
+      "title": "Junior Business Analyst (AI Products, có đào tạo)",
+      "company": "ProtonX",
+      "score": 38.0,
+      "matched_skills": [
+        "SQL",
+        "Agile",
+        "REST APIs",
+        "LLM/RAG/AI Agent knowledge"
+      ],
+      "missing_skills": [
+        "Business Analysis experience",
+        "Writing Business Requirements/User Stories",
+        "Scrum",
+        "Business Flow/Workflow design (Draw.io)",
+        "Customer requirement gathering"
+      ],
+      "rationale": "Candidate is a strong AI/software engineer with relevant AI/RAG/LLM exposure and SQL/Agile familiarity, but lacks direct Business Analyst experience, requirement-writing, and stakeholder/workflow analysis skills central to this BA role.\""
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/chief-ai-transformation-officer-caito-cmc-technology-solution-4210",
+      "title": "Chief AI Transformation Officer-CAITO, Data Warehousing",
+      "company": "CMC Technology & Solution",
+      "score": 3.0,
+      "matched_skills": [
+        "Python",
+        "AI/ML",
+        "RAG"
+      ],
+      "missing_skills": [
+        "15+ years IT experience",
+        "8+ years Data & Analytics leadership",
+        "5+ years senior technology management",
+        "C-level executive experience (CTO/CDO/CAIO)",
+        "Enterprise Data Warehousing",
+        "Solution Architecture at enterprise scale",
+        "Stakeholder management at executive level",
+        "Large team leadership"
+      ],
+      "rationale": "This is a C-level executive role requiring 15+ years of IT leadership and enterprise-scale experience, while the candidate is an early-career developer with personal AI projects and no leadership or enterprise track record."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/senior-ai-engineer-mlops-machine-learning-llm-ssi-securities-corporation-4137",
+      "title": "Senior AI Engineer (MLOps/Machine Learning/LLM)",
+      "company": "SSI Securities Corporation",
+      "score": 38.0,
+      "matched_skills": [
+        "Python",
+        "FastAPI",
+        "LLM",
+        "RAG",
+        "LangChain",
+        "LLM Fine-Tuning (LoRA/PEFT)",
+        "Docker",
+        "CI/CD",
+        "REST APIs",
+        "Vector DB (Qdrant/ChromaDB)",
+        "Multi-Agent Orchestration"
+      ],
+      "missing_skills": [
+        "3-6 years production ML system experience",
+        "Kubernetes",
+        "MLOps stack (MLflow/W&B, Airflow/Kubeflow, feature store)",
+        "Model serving (BentoML/Triton/Ray Serve)",
+        "Observability (Prometheus, Grafana, OpenTelemetry)",
+        "A/B testing, shadow/canary deployment",
+        "NoSQL",
+        "Finance/securities domain experience",
+        "Model drift monitoring & retraining pipelines"
+      ],
+      "rationale": "Strong LLM/RAG/fine-tuning skills align with LLMOps needs, but candidate lacks senior-level production MLOps infrastructure (Kubernetes, MLflow, model serving frameworks, observability) and required years of experience for this senior role."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/qa-engineer-python-automation-ai-ml-motorola-solutions-1816",
+      "title": "QA Engineer (Python, Automation, AI, ML)",
+      "company": "Motorola Solutions",
+      "score": 38.0,
+      "matched_skills": [
+        "Python",
+        "CI/CD",
+        "Git",
+        "AI/ML experience (LLM fine-tuning, RAG)",
+        "Automated testing (built test suites for personal projects)"
+      ],
+      "missing_skills": [
+        "Formal QA/Software Quality Engineering experience",
+        "C++ or JavaScript proficiency",
+        "Computer Vision fundamentals",
+        "Cloud platforms (AWS, Azure, GCP)",
+        "IoT/Robotics experience",
+        "Scrum",
+        "Jira",
+        "TestRail",
+        "ML analytics metrics (mAP, Precision/Recall, F1-score)",
+        "3+ years professional QA/backend experience"
+      ],
+      "rationale": "Candidate has strong AI/ML and Python skills with some automated testing experience, but lacks dedicated QA engineering background, CV, cloud, and IoT/Robotics experience required for this role."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/hcm-bridge-engineer-ai-solutions-japanese-n1-hybrid-technologies-5451",
+      "title": "[HCM] Bridge Engineer (AI Solutions, Japanese N1)",
+      "company": "Hybrid Technologies",
+      "score": 15.0,
+      "matched_skills": [
+        "Python",
+        "TypeScript",
+        "RAG",
+        "LLM/Generative AI experience",
+        "AI Agent/Multi-Agent Orchestration"
+      ],
+      "missing_skills": [
+        "Japanese N1 proficiency",
+        "Bridge Engineer / client-facing liaison experience in Japan",
+        "Requirement Definition and Basic Design documentation",
+        "Java",
+        "C++/C#/Rust/Scala/PHP/Go",
+        "2+ years professional software development experience",
+        "Direct experience working with Japanese clients"
+      ],
+      "rationale": "Candidate has strong AI/LLM technical skills but lacks the core required Japanese language proficiency, bridge engineer client-liaison experience, and formal requirement/design documentation background essential to this role."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/senior-data-platform-engineer-ai-aws-azure-gcp-erria-group-4915",
+      "title": "Senior Data / Platform Engineer (AI, AWS, Azure, GCP)",
+      "company": "ERRIA GROUP",
+      "score": 30.0,
+      "matched_skills": [
+        "Python",
+        "RAG",
+        "LLM/Fine-Tuning",
+        "FastAPI",
+        "REST APIs",
+        "Docker",
+        "CI/CD",
+        "Vector search (Qdrant/ChromaDB)",
+        "SQL"
+      ],
+      "missing_skills": [
+        "5+ years software/data engineering experience",
+        "Anthropic Claude API / MCP / agentic Claude Code experience",
+        "Production data pipeline architecture at scale",
+        "AWS/Azure/GCP cloud experience (EU regions)",
+        "Security-conscious engineering",
+        "Entity resolution",
+        "Microsoft Graph / CRM integrations",
+        "GDPR-aware engineering",
+        "Speech-to-text pipelines",
+        "Maritime/logistics/B2B sales-tech domain exposure"
+      ],
+      "rationale": "Candidate has relevant AI/RAG/LLM project experience but lacks the required 5+ years of professional data/platform engineering, cloud (AWS/Azure/GCP) production experience, and Claude-specific/agentic tooling required for this senior architect role."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai-consultant-python-javascript-typescript-serdao-3253",
+      "title": "AI Consultant (Python, JavaScript, TypeScript)",
+      "company": "Serdao",
+      "score": 62.0,
+      "matched_skills": [
+        "Python",
+        "TypeScript",
+        "RAG",
+        "Multi-Agent Orchestration",
+        "LangChain",
+        "FastAPI",
+        "ChromaDB",
+        "Next.js",
+        "LLM Fine-Tuning",
+        "Docker",
+        "CI/CD",
+        "REST APIs",
+        "Git",
+        "Agile"
+      ],
+      "missing_skills": [
+        "3+ years professional AI engineering experience",
+        "LangGraph",
+        "LlamaIndex",
+        "FAISS/Weaviate/Pinecone",
+        "AWS or major cloud platform experience",
+        "LLMOps tooling",
+        "React",
+        "JavaScript",
+        "OpenAI/Anthropic/Vertex/Azure AI integrations",
+        "Compliance-aware system design for regulated industries"
+      ],
+      "rationale": "Strong technical overlap in RAG, multi-agent, LangChain, FastAPI, Next.js and Python, but lacks required years of professional experience, cloud platform exposure, and some specific tools (LangGraph, LlamaIndex, major vector DBs beyond ChromaDB)."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai-engineer-python-ml-llm-ngan-hang-tmcp-sai-gon-ha-noi-shb-1341",
+      "title": "AI Engineer (Python,ML,LLM)",
+      "company": "Ngân hàng TMCP Sài Gòn - Hà Nội (SHB)",
+      "score": 58.0,
+      "matched_skills": [
+        "Python",
+        "PyTorch",
+        "LLM Fine-Tuning (LoRA/PEFT)",
+        "LangChain",
+        "RAG",
+        "Vector Databases (ChromaDB, Qdrant)",
+        "FastAPI",
+        "REST APIs",
+        "Docker",
+        "CI/CD",
+        "Git",
+        "Agile",
+        "Transformers"
+      ],
+      "missing_skills": [
+        "TensorFlow",
+        "AWS/Azure Cloud services",
+        "TensorRT/quantization/edge deployment",
+        "LangGraph",
+        "2.5+ years formal AI Engineer/Data Scientist experience",
+        "Banking domain experience",
+        "Vietnamese/English bilingual communication proof"
+      ],
+      "rationale": "Strong technical overlap in Python, PyTorch, LLM/RAG and fine-tuning skills, but lacks required professional experience length, cloud platform exposure, and edge/optimization deployment expertise."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/machine-learning-operations-ai-ml-ops-mb-bank-2036",
+      "title": "Machine Learning Operations (AI/ML Ops)",
+      "company": "MB Bank",
+      "score": 38.0,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "Docker",
+        "CI/CD",
+        "Machine Learning/AI project experience"
+      ],
+      "missing_skills": [
+        "Power BI",
+        "Microsoft SQL Server",
+        "Oracle",
+        "Kubernetes",
+        "Hadoop",
+        "Spark",
+        "Airflow",
+        "Kafka",
+        "Kubeflow",
+        "MLFlow",
+        "Big Data infrastructure operations",
+        "R"
+      ],
+      "rationale": "Candidate has strong AI/ML and Python/SQL/Docker/CI-CD skills but lacks the specific BigData/Ops stack (Hadoop, Spark, Airflow, Kafka, Kubeflow, MLFlow, Oracle, Power BI) required for this MLOps banking role."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai-engineer-llm-agents-everfit-5758",
+      "title": "AI Engineer (LLM, Agents)",
+      "company": "Everfit",
+      "score": 78.0,
+      "matched_skills": [
+        "Python",
+        "FastAPI",
+        "RAG",
+        "LLM Fine-Tuning (LoRA/PEFT)",
+        "Multi-Agent Orchestration",
+        "LangChain",
+        "ChromaDB/Qdrant vector search",
+        "Transformers",
+        "REST APIs",
+        "Docker",
+        "CI/CD",
+        "Git",
+        "Agile",
+        "Eval/testing infrastructure (automated tests, accuracy benchmarking)"
+      ],
+      "missing_skills": [
+        "Direct OpenAI/Anthropic SDK usage",
+        "LangGraph",
+        "Trustcall",
+        "BAML",
+        "Langfuse",
+        "MCP",
+        "n8n",
+        "LLM observability (token cost, latency tracking)",
+        "Health informatics/fitness domain background"
+      ],
+      "rationale": "Strong hands-on RAG/LLM/agentic project experience and Python/FastAPI skills align well, but lacks explicit frontier LLM SDK usage and several nice-to-have observability/agent tools.\""
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai-powered-principal-fullstack-engineer-java-go-ror-money-forward-vietnam-co-ltd-4718",
+      "title": "AI-Powered Principal Fullstack Engineer (Java/Go/RoR)",
+      "company": "MONEY FORWARD VIETNAM CO.,LTD",
+      "score": 32.0,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "LLM/Generative AI experience",
+        "RAG",
+        "FastAPI",
+        "Next.js",
+        "REST APIs",
+        "Docker",
+        "CI/CD"
+      ],
+      "missing_skills": [
+        "Java",
+        "Golang",
+        "Ruby on Rails",
+        "React/Vue/Angular",
+        "8+ years professional experience",
+        "Principal-level architecture experience",
+        "Product requirement translation track record"
+      ],
+      "rationale": "Strong AI/LLM and full-stack project skills but lacks required backend languages (Java/Go/RoR) and the 8+ years senior/principal-level experience the role demands.\""
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/senior-ai-engineer-python-for-game-development-gameloft-3643",
+      "title": "Senior AI Engineer (Python, for Game Development)",
+      "company": "Gameloft",
+      "score": 32.0,
+      "matched_skills": [
+        "Python",
+        "PyTorch",
+        "LLM Fine-Tuning (LoRA/PEFT)",
+        "RAG",
+        "Multi-Agent Orchestration",
+        "LangChain",
+        "FastAPI",
+        "Transformers",
+        "Conversational AI (chatbot with safety system)",
+        "Prompt engineering"
+      ],
+      "missing_skills": [
+        "Computer Vision (object detection, classification, tracking)",
+        "TensorFlow",
+        "Game development experience",
+        "Model deployment to mobile/edge/WebGL/on-device",
+        "Generative AI for image generation/content creation",
+        "Senior-level production AI/ML system ownership",
+        "Mentoring experience"
+      ],
+      "rationale": "Candidate has strong LLM/RAG/agent and Python skills but lacks the core required computer vision, TensorFlow, game industry, and edge-deployment expertise this senior role demands."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ky-su-tri-tue-nhan-tao-ai-engineer-vic-viettel-group-4934",
+      "title": "Kỹ sư trí tuệ nhân tạo - AI Engineer (VIC)",
+      "company": "Viettel Group",
+      "score": 68.0,
+      "matched_skills": [
+        "Python",
+        "LLM",
+        "RAG",
+        "LangChain",
+        "PyTorch",
+        "Multi-Agent Orchestration",
+        "Vector Database (ChromaDB, Qdrant)",
+        "SQL",
+        "Docker",
+        "FastAPI",
+        "Transformers",
+        "LLM Fine-Tuning (LoRA/PEFT)"
+      ],
+      "missing_skills": [
+        "Java",
+        "TensorFlow",
+        "HuggingFace (explicit)",
+        "LlamaIndex",
+        "Kubernetes",
+        "Cloud AI services",
+        "2+ years formal AI/ML industry experience",
+        "TOEIC/IELTS certification"
+      ],
+      "rationale": "Strong technical overlap in LLM, RAG, multi-agent, PyTorch, and vector DB skills from personal projects, but lacks Java, TensorFlow, Kubernetes, formal AI/ML work experience, and required language certification.\""
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai/ho-chi-minh-hcm?job_selected=ai-engineer-llm-integration-copilot-python-net-mitek-vietnam-4829&page=2",
+      "title": "AI Engineer (LLM Integration / Copilot / Python / .NET)",
+      "company": "MiTek Vietnam",
+      "score": 62.0,
+      "matched_skills": [
+        "Python",
+        "TypeScript",
+        "LLM integration/prompt engineering",
+        "RAG",
+        "Multi-Agent Orchestration",
+        "REST APIs",
+        "CI/CD",
+        "Docker",
+        "Git",
+        "FastAPI",
+        "Testing (automated tests)",
+        "LangChain"
+      ],
+      "missing_skills": [
+        ".NET/C#",
+        "GitHub Copilot/Claude tool deployment experience",
+        "Azure",
+        "Developer-enablement/DevEx/platform experience",
+        "MCP or agent/skill frameworks",
+        "3+ years professional software engineering experience",
+        "Code review process leadership"
+      ],
+      "rationale": "Strong LLM/agentic/RAG and Python/TypeScript skills align well with core AI requirements, but lacks .NET, Azure, formal 3+ years experience, and explicit developer-enablement/Copilot rollout background.\""
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai/ho-chi-minh-hcm?job_selected=ai-engineer-trustify-technology-3604",
+      "title": "AI Engineer",
+      "company": "Trustify Technology",
+      "score": 68.0,
+      "matched_skills": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "RAG",
+        "LLM Fine-Tuning (LoRA/PEFT)",
+        "Vector databases (ChromaDB, Qdrant)",
+        "LangChain",
+        "FastAPI",
+        "Multi-Agent Orchestration",
+        "Transformers",
+        "REST APIs",
+        "Docker",
+        "CI/CD",
+        "Git",
+        "Agile"
+      ],
+      "missing_skills": [
+        "3+ years professional experience in data science/ML/AI",
+        "TensorFlow",
+        "Cloud platforms (AWS/GCP/Azure) production experience",
+        "MLOps tools/practices",
+        "Computer vision tools (OpenCV, YOLO, Detectron)",
+        "Google Document AI / data labelling experience",
+        "BS/MS/PhD credential explicitly stated"
+      ],
+      "rationale": "Strong technical overlap in RAG, LLM fine-tuning, Python/PyTorch and agentic AI projects, but lacks the required 3+ years professional experience, cloud/MLOps production exposure, and CV tooling.\""
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai/ho-chi-minh-hcm?job_selected=middle-ai-engineer-machine-learning-smartbit-technology-4034",
+      "title": "Middle AI Engineer ( Machine learning )",
+      "company": "Smartbit Technology",
+      "score": 62.0,
+      "matched_skills": [
+        "RAG pipelines",
+        "LLM Fine-Tuning (LoRA/PEFT)",
+        "Multi-Agent Orchestration",
+        "Transformers",
+        "ChromaDB",
+        "LangChain",
+        "FastAPI",
+        "REST APIs",
+        "Docker",
+        "CI/CD",
+        "Vector search (Qdrant)",
+        "Python",
+        "Conversational AI (chatbot) building",
+        "Model evaluation/benchmarking",
+        "Cloud deployment (Fly.io, Vercel, Railway)"
+      ],
+      "missing_skills": [
+        "3-5 years professional AI/ML experience",
+        "FAISS/Pinecone/Weaviate experience",
+        "ETL/ELT data pipeline design",
+        "Data warehouse design",
+        "AutoGen or LlamaIndex framework experience",
+        "Voicebot-specific development",
+        "Enterprise-scale microservices deployment"
+      ],
+      "rationale": "Strong technical overlap in RAG, LLM, and agent orchestration skills from personal projects, but lacks the required 3-5 years professional experience and enterprise data pipeline/ETL background."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai/ho-chi-minh-hcm?job_selected=ai-engineer-ml-llm-cong-ty-co-phan-chung-khoan-kafi-1643",
+      "title": "AI Engineer (ML, LLM)",
+      "company": "AI Engineer (ML, LLM)CÔNG TY CỔ PHẦN CHỨNG KHOÁN KAFI",
+      "score": 72.0,
+      "matched_skills": [
+        "Python",
+        "RAG",
+        "LangChain",
+        "Vector databases/embeddings (ChromaDB, Qdrant)",
+        "LLM Fine-Tuning (LoRA/PEFT)",
+        "FastAPI",
+        "Multi-Agent Orchestration",
+        "Docker",
+        "CI/CD",
+        "REST APIs",
+        "Git",
+        "Agile",
+        "End-to-end AI product deployment",
+        "Prompt engineering (implied via LLM app building)",
+        "Chatbots/AI assistants"
+      ],
+      "missing_skills": [
+        "Direct OpenAI/Claude API production experience at scale",
+        "Financial services/trading/investment domain experience",
+        "Experience with external vendor AI system takeover",
+        "Cloud platforms (AWS/GCP/Azure) experience",
+        "BI tools/data pipeline/analytics systems experience",
+        "2-5+ years formal applied AI/ML engineering experience"
+      ],
+      "rationale": "Strong technical overlap in RAG, LangChain, LLM fine-tuning, and end-to-end AI deployment from personal projects, but lacks professional-level experience years, financial domain exposure, and cloud/vendor integration experience the posting emphasizes."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai/ho-chi-minh-hcm?job_selected=senior-ai-engineer-genai-rag-multi-agent-aws-sun-life-vietnam-insurance-company-limited-2721",
+      "title": "Senior AI Engineer (GenAI / RAG / Multi-Agent | AWS)",
+      "company": "Sun Life Vietnam Insurance Company Limited",
+      "score": 32.0,
+      "matched_skills": [
+        "Python",
+        "RAG",
+        "LLM Fine-Tuning (LoRA/PEFT)",
+        "Multi-Agent Orchestration",
+        "LangChain",
+        "Transformers",
+        "PyTorch",
+        "Docker",
+        "FastAPI",
+        "CI/CD",
+        "REST APIs",
+        "Git",
+        "Agile"
+      ],
+      "missing_skills": [
+        "5-8 years AI/ML engineering experience",
+        "Production AWS experience (SageMaker, Bedrock)",
+        "Kubernetes",
+        "Terraform",
+        "LangGraph",
+        "MLOps pipelines at enterprise scale",
+        "Computer Vision",
+        "Automatic Speech Recognition",
+        "Insurance/Fintech domain experience",
+        "AWS certifications"
+      ],
+      "rationale": "Strong RAG/LLM/multi-agent and Python skills align well, but candidate lacks the required 5-8 years experience, AWS production expertise, Kubernetes/Terraform, and enterprise-scale MLOps deployment the senior role demands."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai/ho-chi-minh-hcm?job_selected=ai-engineer-beyondsoft-technology-vietnam-company-limited-3750",
+      "title": "AI Engineer",
+      "company": "Beyondsoft Technology (Vietnam) Company Limited",
+      "score": 72.0,
+      "matched_skills": [
+        "Python",
+        "TypeScript",
+        "LLM-integrated workflows",
+        "RAG",
+        "Multi-Agent Orchestration",
+        "FastAPI",
+        "REST APIs",
+        "LangChain",
+        "Docker",
+        "CI/CD",
+        "Git",
+        "SQL",
+        "PyTorch",
+        "ChromaDB/vector search",
+        "Debugging & evaluating AI systems",
+        "Prompt engineering & fine-tuning judgment"
+      ],
+      "missing_skills": [
+        "Microsoft stack (.NET/C#/Azure/Azure OpenAI)",
+        "Microsoft Fabric",
+        "Dimensional modeling (star/snowflake schemas)",
+        "ETL pipelines / big data",
+        "Enterprise data governance & semantic layers",
+        "Permission-aware/entitlement-based AI design"
+      ],
+      "rationale": "Strong hands-on AI engineering, RAG, agent, and evaluation experience align well with core role requirements, but lacks enterprise data governance, Microsoft stack, and data engineering background emphasized in the posting."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai/ho-chi-minh-hcm?job_selected=ai-ml-engineer-ahamove-4709",
+      "title": "AI/ML Engineer",
+      "company": "Ahamove",
+      "score": 62.0,
+      "matched_skills": [
+        "Python",
+        "SQL",
+        "REST APIs",
+        "FastAPI",
+        "Docker",
+        "CI/CD",
+        "Machine Learning (model training/evaluation via PyTorch, scikit-learn)",
+        "Model deployment/serving experience",
+        "Git",
+        "Agile"
+      ],
+      "missing_skills": [
+        "Feature stores / model registries / experiment tracking",
+        "Kubernetes",
+        "Airflow",
+        "Kafka",
+        "Spark",
+        "BigQuery",
+        "PostgreSQL",
+        "Redis",
+        "Data drift/monitoring for production ML systems",
+        "A/B testing / backtesting / online evaluation",
+        "Real-time prediction/ranking/pricing/fraud/dispatching systems experience"
+      ],
+      "rationale": "Strong Python/ML/deployment background from personal AI projects overlaps with core requirements, but lacks production MLOps infra experience (Airflow, Kafka, Spark, monitoring tools) and large-scale marketplace/ranking system exposure."
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai/ho-chi-minh-hcm?job_selected=ai-engineer-agentic-systems-backend-smilegate-vietnam-0304",
+      "title": "AI Engineer (Agentic Systems & Backend)",
+      "company": "Smilegate Vietnam",
+      "score": 45.0,
+      "matched_skills": [
+        "Python",
+        "RAG",
+        "Vector Databases (Qdrant, ChromaDB)",
+        "LangChain",
+        "Multi-Agent Orchestration",
+        "FastAPI",
+        "REST APIs",
+        "SQL",
+        "Docker",
+        "CI/CD",
+        "LLM Fine-Tuning (LoRA/PEFT)",
+        "Prompt Engineering",
+        "Function Calling/Tool-use (via agent projects)"
+      ],
+      "missing_skills": [
+        "4-6 years professional experience (candidate is a fresher with personal projects)",
+        "Java",
+        "gRPC",
+        "Microservices architecture in production",
+        "NoSQL (MongoDB/Cassandra)",
+        "LangGraph/CrewAI/AutoGen",
+        "Evaluation frameworks (Ragas, Arize Phoenix, LangSmith)",
+        "Kubernetes",
+        "Redis/Kafka/RabbitMQ",
+        "Cloud platforms (AWS/GCP/Azure)",
+        "Data structures/algorithms/design patterns depth",
+        "Korean team collaboration context"
+      ],
+      "rationale": "Strong AI/RAG/agentic project skills align well with AI specialization requirements, but lacks the required 4-6 years professional experience, Java/gRPC backend depth, and several specific tooling requirements (LangGraph, evaluation frameworks, Kubernetes).\""
+    },
+    {
+      "source_url": "https://itviec.com/it-jobs/ai/ho-chi-minh-hcm?job_selected=ai-agent-engineer-llm-api-erria-group-4349",
+      "title": "AI Agent Engineer (LLM, API)",
+      "company": "ERRIA GROUP",
+      "score": 58.0,
+      "matched_skills": [
+        "LLM application development",
+        "RAG",
+        "Multi-Agent Orchestration",
+        "LangChain",
+        "FastAPI",
+        "REST APIs",
+        "Docker",
+        "CI/CD",
+        "Python",
+        "Prompt/dialogue design (evidenced via Depression Companion safety system)",
+        "Evaluation/testing discipline (automated test suites)",
+        "Production deployment experience"
+      ],
+      "missing_skills": [
+        "2-5 years professional engineering experience (candidate appears junior/fresher)",
+        "Anthropic Claude API hands-on production experience",
+        "Customer-facing commercial/BDR or sales-tech experience",
+        "Tone/escalation judgment for customer-facing outreach",
+        "Maritime/logistics domain knowledge",
+        "Danish/European B2B market familiarity"
+      ],
+      "rationale": "Strong technical LLM/RAG/agent skills and shipped AI projects, but lacks the required years of production/customer-facing experience and commercial B2B/sales judgment central to this role.\""
+    }
+  ],
+  "failures": [],
+  "drift": []
+}
