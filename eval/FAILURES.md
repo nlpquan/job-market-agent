@@ -1,0 +1,64 @@
+# Failure Log
+
+Every failure hit during development or operation, with root cause and fix.
+Recurrence is tracked so silent regressions don't slip back in.
+
+## 1. MCP server subprocess not found on Windows
+
+**What happened:** The Notion MCP server (spawned via `npx`) failed immediately
+with `FileNotFoundError [WinError 2] The system cannot find the file specified`,
+even though `npx` worked fine from an interactive shell.
+
+**Root cause:** `StdioServerParameters.env` replaces the subprocess environment
+entirely rather than extending it. Passing only the `OPENAPI_MCP_HEADERS` value
+wiped `PATH`, so Windows couldn't resolve `npx.cmd` when spawning the process
+directly (no shell involved). Windows also needed the `.cmd` shim explicitly —
+spawning bare `npx` doesn't resolve on Windows without going through a shell.
+
+**Fix applied:** Merge `os.environ` into the subprocess environment instead of
+replacing it (`{**os.environ, "OPENAPI_MCP_HEADERS": headers}`), and pick
+`npx.cmd` vs `npx` based on `sys.platform`. See `src/ingest/notion.py`.
+
+**Recurred after fix:** No — verified with a live MCP handshake and tool call.
+
+## 2. Wrong Notion API tool name (data source vs. database)
+
+**What happened:** Querying the tracker database failed with
+`McpError: Method API-post-database-query not found`.
+
+**Root cause:** Assumed the older Notion API shape (query a database directly
+by `database_id`). The current Notion API separates a database from its
+underlying data source(s); querying requires a `data_source_id`, obtained by
+first retrieving the database via `API-retrieve-a-database`. The MCP server's
+actual tool list (`API-query-data-source`, not `API-post-database-query`)
+only became visible by listing the server's tools directly instead of
+assuming the tool name.
+
+**Fix applied:** Added a resolution step that retrieves the database, reads
+its `data_sources[0].id`, and queries that data source instead of the
+database ID directly. See `_resolve_data_source_id` in `src/ingest/notion.py`.
+
+**Recurred after fix:** No — verified against a real tracker database, one
+posting fetched and validated cleanly.
+
+## 3. Malformed tool-call output crashed the whole graph run
+
+**What happened:** During a live run, the model's drafting tool call came
+back as `{"bullets": "{\"posting_source_url\": ...full JSON as a string...}"}`
+instead of matching the `DraftBullets` schema. The resulting Pydantic
+`ValidationError` propagated all the way up through LangGraph and aborted the
+entire run — including the postings that had already scored and drafted
+successfully in the same batch.
+
+**Root cause:** `score_node` and `draft_node` called the model and validated
+its output inline with no error handling, so one malformed response took down
+every other posting in the same batch instead of being isolated and logged.
+
+**Fix applied:** Both nodes now iterate postings individually, catch
+exceptions per posting, and record them into `score_failures` /
+`draft_failures` on the agent state instead of raising. A bad response now
+costs one posting's result, not the run. See `src/agent/nodes.py`.
+
+**Recurred after fix:** Not yet observed again in subsequent runs — will keep
+tracking via `score_failures`/`draft_failures` counts once the eval harness
+is running regularly.
